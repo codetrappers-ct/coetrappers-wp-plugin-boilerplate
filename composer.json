@@ -1,5 +1,5 @@
 {
-  "name": "coetrappers/coetrappers-wp-plugin-boilerplate",
+  "name": "codetrappers/codetrappers-wp-plugin-boilerplate",
   "description": "Opinionated starter for building maintainable WordPress plugins.",
   "type": "wordpress-plugin",
   "license": "GPL-2.0-or-later",
@@ -8,7 +8,7 @@
   },
   "autoload": {
     "psr-4": {
-      "Coetrappers\\\\CoetrappersWpPluginBoilerplate\\\\": "src/"
+      "Codetrappers\\\\CodetrappersWpPluginBoilerplate\\\\": "src/"
     }
   }
 }

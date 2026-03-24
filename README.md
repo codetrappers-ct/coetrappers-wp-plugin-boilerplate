@@ -1,12 +1,12 @@
-# Coetrappers WP Plugin Boilerplate
+# Codetrappers WP Plugin Boilerplate
 
-`coetrappers-wp-plugin-boilerplate` is a wordpress plugin boilerplate for the Coetrappers project set.
+`codetrappers-wp-plugin-boilerplate` is a wordpress plugin boilerplate for the Codetrappers project set.
 Opinionated starter for building maintainable WordPress plugins.
 The codebase is scaffolded to be a clean starting point, not a complete production feature.
 
 ## Project Summary
 
-- Slug: `coetrappers-wp-plugin-boilerplate`
+- Slug: `codetrappers-wp-plugin-boilerplate`
 - Type: WordPress plugin boilerplate
 - Focus: boilerplate, plugin, starter
 

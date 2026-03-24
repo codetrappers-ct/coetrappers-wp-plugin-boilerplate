@@ -1,5 +1,5 @@
 <?php
-namespace Coetrappers\CoetrappersWpPluginBoilerplate;
+namespace Codetrappers\CodetrappersWpPluginBoilerplate;
 
 if ( ! defined( 'ABSPATH' ) ) {
 	exit;
@@ -11,6 +11,6 @@ class Application {
 	}
 
 	public function load_textdomain() {
-		load_plugin_textdomain( 'coetrappers-wp-plugin-boilerplate', false, dirname( plugin_basename( __FILE__ ) ) . '/languages' );
+		load_plugin_textdomain( 'codetrappers-wp-plugin-boilerplate', false, dirname( plugin_basename( __FILE__ ) ) . '/languages' );
 	}
 }
