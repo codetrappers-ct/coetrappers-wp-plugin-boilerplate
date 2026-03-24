@@ -1,0 +1,6 @@
+<?xml version="1.0"?>
+<ruleset name="Coetrappers WP Plugin Boilerplate">
+  <rule ref="WordPress-Core" />
+  <file>coetrappers-wp-plugin-boilerplate/coetrappers-wp-plugin-boilerplate.php</file>
+  <arg name="basepath" value="." />
+</ruleset>
